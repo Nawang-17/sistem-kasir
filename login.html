@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7fb">
+  <title>Masuk — Nadev POS</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="login-page">
+  <main class="login-card">
+    <a class="brand brand-login" href="index.html"><span class="brand-mark">N</span><span>Nadev<span class="brand-light">POS</span></span></a>
+    <p class="eyebrow">SELAMAT DATANG KEMBALI</p>
+    <h1>Masuk ke akun Anda</h1>
+    <p class="muted">Kelola bisnis Anda dengan lebih mudah.</p>
+    <form id="login-form" class="form-stack">
+      <label>Email atau nama pengguna<input name="username" autocomplete="username" required placeholder="admin"></label>
+      <label>Kata sandi<input name="password" type="password" autocomplete="current-password" required placeholder="Masukkan kata sandi"></label>
+      <p class="form-error" id="login-error" role="alert"></p>
+      <button class="button button-primary button-wide" type="submit">Masuk <span aria-hidden="true">→</span></button>
+    </form>
+    <div class="demo-hint">Akun demo: <strong>admin</strong> / <strong>admin123</strong></div>
+    <p class="login-foot">Nadev POS · Aplikasi kasir sederhana untuk bisnis Anda</p>
+  </main>
+  <script src="js/storage.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

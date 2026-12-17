@@ -1,0 +1,47 @@
+.app-layout { min-height: 100vh; }
+.sidebar { position: fixed; z-index: 12; inset: 0 auto 0 0; display: flex; width: 248px; flex-direction: column; padding: 25px 17px 18px; border-right: 1px solid #eff0f5; background: #fff; }
+.sidebar .brand { margin: 0 0 26px 8px; }
+.store-switch { display: flex; min-height: 58px; align-items: center; gap: 10px; padding: 9px 10px; border: 1px solid #f0f0f5; border-radius: 10px; background: #fcfcfe; }
+.store-icon { display: grid; width: 34px; height: 34px; flex: 0 0 34px; place-items: center; border-radius: 9px; background: #f0edff; color: var(--purple); font-weight: 700; }
+.store-switch strong, .store-switch small, .user-chip strong, .user-chip small { display: block; }
+.store-switch strong { font-size: 11px; }
+.store-switch small, .user-chip small { margin-top: 3px; color: var(--muted); font-size: 10px; }
+.store-switch .chevron { margin-left: auto; color: #a6aabb; }
+.side-nav { flex: 1; overflow-y: auto; padding: 12px 0; }
+.nav-group { margin: 11px 0 20px; }
+.nav-label { margin: 0 0 8px 11px; color: #a5a9b7; font-size: 9px; font-weight: 700; letter-spacing: 1.05px; }
+.side-link { display: flex; min-height: 40px; align-items: center; gap: 12px; margin: 3px 0; padding: 0 11px; border-radius: 8px; color: #777e92; font-size: 12px; font-weight: 600; transition: .15s ease; }
+.side-link:hover { background: #f8f7ff; color: var(--purple); }
+.side-link.is-active { background: #f0edff; color: var(--purple); }
+.nav-icon { display: grid; width: 20px; place-items: center; color: #969bb0; font-size: 17px; font-weight: 500; }
+.side-link.is-active .nav-icon { color: var(--purple); }
+.sidebar-bottom { margin-top: auto; }
+.help-card { display: grid; gap: 7px; margin: 5px 0 12px; padding: 14px; border-radius: 10px; background: #f8f7ff; }
+.help-card .help-icon { color: var(--purple); font-size: 17px; }
+.help-card strong { font-size: 11px; }
+.help-card small { color: var(--muted); font-size: 10px; }
+.help-card a { margin-top: 3px; color: var(--purple); font-size: 10px; font-weight: 700; }
+.help-card a span { float: right; }
+.logout-link { margin: 0; }
+.main-column { min-height: 100vh; margin-left: 248px; }
+.topbar { position: sticky; z-index: 8; top: 0; display: flex; height: 68px; align-items: center; justify-content: space-between; padding: 0 34px; border-bottom: 1px solid #eff0f5; background: rgba(255,255,255,.94); backdrop-filter: blur(12px); }
+.global-search { display: flex; width: min(330px, 38vw); min-height: 36px; align-items: center; gap: 8px; padding: 0 10px; border: 1px solid #eceef4; border-radius: 8px; color: #a3a8b7; }
+.global-search > span, .table-search > span { font-size: 18px; line-height: 1; }
+.global-search input { min-height: 30px; padding: 4px 0; border: 0; outline: 0; box-shadow: none; font-size: 11px; }
+.global-search input:focus { box-shadow: none; }
+.global-search kbd { padding: 3px 5px; border: 1px solid #ebecf1; border-radius: 4px; background: #fafafd; color: #9a9eae; font: 9px "DM Sans", sans-serif; white-space: nowrap; }
+.topbar-actions { display: flex; align-items: center; gap: 15px; }
+.notification-button { position: relative; border: 0; font-size: 16px; }
+.notification-button i { position: absolute; top: 7px; right: 8px; width: 6px; height: 6px; border: 1px solid white; border-radius: 50%; background: #ed6b78; }
+.topbar-divider { width: 1px; height: 28px; background: var(--line); }
+.user-chip { display: flex; align-items: center; gap: 9px; }
+.user-chip strong { max-width: 120px; overflow: hidden; font-size: 11px; text-overflow: ellipsis; white-space: nowrap; }
+.user-chip .chevron { margin-left: 5px; color: #a6aabb; }
+.avatar { display: grid; width: 33px; height: 33px; place-items: center; border-radius: 50%; background: #efeaff; color: var(--purple); font-size: 10px; font-weight: 700; }
+.main-content { max-width: 1570px; min-height: calc(100vh - 68px); margin: 0 auto; padding: 29px 34px 18px; }
+.page-heading { display: flex; align-items: flex-end; justify-content: space-between; margin-bottom: 24px; }
+.today-date { display: inline-flex; padding: 8px 11px; border: 1px solid #e9ebf2; border-radius: 8px; background: white; color: #747b8f; font-size: 11px; }
+.app-footer { display: flex; justify-content: space-between; gap: 15px; padding: 23px 0 5px; color: #a2a6b4; font-size: 10px; }
+.app-footer b { color: #e77c8a; }
+.sidebar-scrim { display: none; }
+.mobile-menu { display: none; }
